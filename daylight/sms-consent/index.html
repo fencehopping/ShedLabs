@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="How household members opt in to Daylight grocery-list text messages." />
+    <title>Daylight SMS Consent</title>
+    <style>
+      :root {
+        color-scheme: light;
+        font-family:
+          Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+          "Segoe UI", sans-serif;
+        color: #17211b;
+        background: #f3f0e8;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        background:
+          radial-gradient(circle at top left, rgba(255, 255, 255, 0.9), transparent 34rem),
+          #f3f0e8;
+      }
+
+      main {
+        width: min(100% - 2rem, 48rem);
+        margin: 0 auto;
+        padding: 4rem 0 5rem;
+      }
+
+      .eyebrow {
+        margin: 0 0 1rem;
+        color: #68746c;
+        font-size: 0.78rem;
+        font-weight: 750;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+      }
+
+      h1,
+      h2 {
+        letter-spacing: -0.035em;
+      }
+
+      h1 {
+        max-width: 13ch;
+        margin: 0;
+        font-size: clamp(2.7rem, 10vw, 5.4rem);
+        font-weight: 650;
+        line-height: 0.94;
+      }
+
+      .lede {
+        max-width: 42rem;
+        margin: 1.5rem 0 0;
+        color: #4f5d54;
+        font-size: 1.14rem;
+        line-height: 1.65;
+      }
+
+      .card {
+        margin-top: 2.5rem;
+        padding: clamp(1.35rem, 4vw, 2rem);
+        border: 1px solid rgba(23, 33, 27, 0.12);
+        border-radius: 1.4rem;
+        background: rgba(255, 255, 255, 0.78);
+        box-shadow: 0 1.25rem 3rem rgba(31, 40, 34, 0.08);
+        backdrop-filter: blur(12px);
+      }
+
+      h2 {
+        margin: 0 0 1rem;
+        font-size: 1.55rem;
+      }
+
+      p,
+      li {
+        line-height: 1.65;
+      }
+
+      ol,
+      ul {
+        margin: 0;
+        padding-left: 1.35rem;
+      }
+
+      li + li {
+        margin-top: 0.6rem;
+      }
+
+      code {
+        padding: 0.15rem 0.38rem;
+        border-radius: 0.35rem;
+        background: #e8ece8;
+        color: #193f2b;
+        font-family: inherit;
+        font-weight: 750;
+      }
+
+      .cta {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 3.25rem;
+        margin-top: 1.35rem;
+        padding: 0 1.25rem;
+        border-radius: 999px;
+        background: #1d5b3a;
+        color: #fff;
+        font-weight: 750;
+        text-decoration: none;
+      }
+
+      .cta:focus-visible {
+        outline: 3px solid #9fcfaf;
+        outline-offset: 3px;
+      }
+
+      .fine-print {
+        color: #5d685f;
+        font-size: 0.92rem;
+      }
+
+      footer {
+        margin-top: 2rem;
+        color: #5d685f;
+        font-size: 0.9rem;
+      }
+
+      footer a {
+        color: inherit;
+      }
+
+      footer a + a::before {
+        content: " · ";
+        text-decoration: none;
+      }
+
+      @media (max-width: 34rem) {
+        main {
+          padding-top: 2.5rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <p class="eyebrow">Daylight by Shed Labs LLC</p>
+      <h1>Text your grocery list home.</h1>
+      <p class="lede">
+        Daylight lets invited household members add grocery items to one shared
+        list by text message. It does not send marketing or promotional texts.
+      </p>
+
+      <section class="card" aria-labelledby="opt-in-heading">
+        <h2 id="opt-in-heading">How to opt in</h2>
+        <ol>
+          <li>Ask your household administrator to add your mobile number to their Daylight household.</li>
+          <li>
+            Text <code>START</code> to <strong>(877) 753-5203</strong> from that mobile number.
+          </li>
+          <li>
+            Daylight will reply with an enrollment confirmation. You can then text grocery items such as
+            <code>milk</code> or <code>eggs</code> to add them to the household list.
+          </li>
+        </ol>
+        <a class="cta" href="sms:+18777535203?&amp;body=START">Text START to Daylight</a>
+      </section>
+
+      <section class="card" aria-labelledby="messages-heading">
+        <h2 id="messages-heading">What messages to expect</h2>
+        <ul>
+          <li>Enrollment and opt-out confirmations.</li>
+          <li>Confirmations for grocery-list items you submit.</li>
+          <li>Household grocery-list status or error messages related to your request.</li>
+        </ul>
+        <p class="fine-print">
+          Message frequency varies with your household's use. Message and data rates may apply.
+          Consent is not a condition of purchase. Daylight does not sell or share mobile numbers
+          or SMS consent information with third parties for marketing or promotional purposes.
+        </p>
+      </section>
+
+      <section class="card" aria-labelledby="controls-heading">
+        <h2 id="controls-heading">You stay in control</h2>
+        <p>
+          Text <code>HELP</code> for help. Text <code>STOP</code> at any time to opt out.
+          After opting out, you will receive one confirmation and no further Daylight messages
+          unless you opt in again.
+        </p>
+        <p>
+          For support, use the
+          <a href="https://shedlabs.studio/contact/">Shed Labs contact form</a>.
+        </p>
+      </section>
+
+      <footer>
+        <span>© Shed Labs LLC</span>
+        <a href="https://shedlabs.studio/privacy-policy/">Privacy Policy</a>
+        <a href="https://shedlabs.studio/terms-and-conditions/">Terms &amp; Conditions</a>
+      </footer>
+    </main>
+  </body>
+</html>
